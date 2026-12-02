@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:52+01:00",
+ "updated": "2026-12-02T15:28+01:00",
  "offers": [
   {
    "name": "KERRYGOLD Extra je 250-g-Becher",
@@ -110,15 +110,6 @@
    "card_percent": null
   },
   {
-   "name": "JACOBS Krönung oder Origins oder CAFÉ HAG Kaffee je 450 - 500-g-Packg.",
-   "price": 5.99,
-   "old_price": 9.99,
-   "percent": 40,
-   "card_only": false,
-   "card_price": 4.99,
-   "card_percent": 50
-  },
-  {
    "name": "K-PURLAND Schinkenschnitzel je 600-g-Packg.",
    "price": 3.49,
    "old_price": 5.39,
@@ -165,6 +156,15 @@
   },
   {
    "name": "Chin. Pomelo rot, lose je Stück",
+   "price": 1.99,
+   "old_price": 2.99,
+   "percent": 33,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Chin. Pomelo gelb, lose je Stück",
    "price": 1.99,
    "old_price": 2.99,
    "percent": 33,
@@ -315,6 +315,15 @@
    "card_only": false,
    "card_price": 2.79,
    "card_percent": 44
+  },
+  {
+   "name": "JACOBS Krönung oder Origins oder CAFÉ HAG Kaffee je 450 - 500-g-Packg.",
+   "price": 4.99,
+   "old_price": 9.99,
+   "percent": 50,
+   "card_only": true,
+   "card_price": null,
+   "card_percent": null
   },
   {
    "name": "TEEKANNE Internationaler Teegenuss je 20 Btl. = 36 - 55-g-Packg.",
@@ -668,15 +677,6 @@
    "card_percent": null
   },
   {
-   "name": "Chin. Pomelo gelb, lose je Stück",
-   "price": 1.99,
-   "old_price": 2.99,
-   "percent": 33,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
    "name": "Span./ital. Bio-Clementinen je 750-g-Packg.",
    "price": 2.49,
    "old_price": 2.99,
@@ -924,15 +924,6 @@
    "price": 24.99,
    "old_price": null,
    "percent": 0,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "K-PURLAND Hähnchen-Minutenschnitzel mariniert je 400-g-Packg.",
-   "price": 3.99,
-   "old_price": 4.99,
-   "percent": 20,
    "card_only": false,
    "card_price": null,
    "card_percent": null
