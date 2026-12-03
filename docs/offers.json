@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:01+01:00",
+ "updated": "2026-12-03T19:54+01:00",
  "offers": [
   {
    "name": "KERRYGOLD Extra je 250-g-Becher",
@@ -648,15 +648,6 @@
    "card_only": false,
    "card_price": 1.99,
    "card_percent": 0
-  },
-  {
-   "name": "IGLO Fischstäbchen je 360 - 450-g-Packg.",
-   "price": 2.69,
-   "old_price": 5.79,
-   "percent": 53,
-   "card_only": false,
-   "card_price": 2.49,
-   "card_percent": 56
   },
   {
    "name": "PARKSIDE PERFORMANCE® Schlagbit-Set je 40-teilig",
@@ -3975,69 +3966,6 @@
    "price": 7.77,
    "old_price": 9.95,
    "percent": 21,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Span. Eisbergsalat je Stück",
-   "price": 0.79,
-   "old_price": 1.19,
-   "percent": 33,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "K-PURLAND Hähnchen-Schenkel XXL je 2-kg-Großpackg.",
-   "price": 6.49,
-   "old_price": 8.49,
-   "percent": 23,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "RAMA Cremefine oder vegane Creme je 200 - 250-ml-Fl./-Becher",
-   "price": 0.79,
-   "old_price": 1.49,
-   "percent": 46,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "BERTOLLI Olivenöl je 500-ml-Fl.",
-   "price": 4.99,
-   "old_price": 7.99,
-   "percent": 37,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "LINDT Weihnachtsmann je 125-g-Stück",
-   "price": 2.99,
-   "old_price": 5.49,
-   "percent": 45,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "CAPRI-SUN Fruchtsaftgetränk je 10 x 0,2-l-Packg.",
-   "price": 2.77,
-   "old_price": 4.29,
-   "percent": 35,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "K-CLASSIC Toilettenpapier Soft XXL je Großpackg. = 20 x 220 Blatt",
-   "price": 5.99,
-   "old_price": 7.45,
-   "percent": 19,
    "card_only": false,
    "card_price": null,
    "card_percent": null
