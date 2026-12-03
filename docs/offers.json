@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:28+01:00",
+ "updated": "2026-12-03T06:01+01:00",
  "offers": [
   {
    "name": "KERRYGOLD Extra je 250-g-Becher",
@@ -630,6 +630,150 @@
    "card_only": false,
    "card_price": 6.39,
    "card_percent": 20
+  },
+  {
+   "name": "WEISS Weiche Lebkuchen je 500-g-Packg.",
+   "price": 2.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 2.69,
+   "card_percent": 0
+  },
+  {
+   "name": "FERRERO Stern je 35 - 42-g-Packg.",
+   "price": 2.22,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 1.99,
+   "card_percent": 0
+  },
+  {
+   "name": "IGLO Fischstäbchen je 360 - 450-g-Packg.",
+   "price": 2.69,
+   "old_price": 5.79,
+   "percent": 53,
+   "card_only": false,
+   "card_price": 2.49,
+   "card_percent": 56
+  },
+  {
+   "name": "PARKSIDE PERFORMANCE® Schlagbit-Set je 40-teilig",
+   "price": 9.99,
+   "old_price": 12.99,
+   "percent": 23,
+   "card_only": false,
+   "card_price": 7.99,
+   "card_percent": 38
+  },
+  {
+   "name": "DYCKHOFF XL-Badteppich je",
+   "price": 14.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 12.99,
+   "card_percent": 13
+  },
+  {
+   "name": "WEINBERGER Wärmedecke »Hüttenstyle« je",
+   "price": 34.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 29.99,
+   "card_percent": 14
+  },
+  {
+   "name": "STARBUCKS Kaffeemischgetränk je 220-ml-Becher",
+   "price": 1.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 1.29,
+   "card_percent": 0
+  },
+  {
+   "name": "K-CLASSIC Käse-Snacks je 220-g-Packg.",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 1.79,
+   "card_percent": 0
+  },
+  {
+   "name": "RÜGENWALDER MÜHLE Vegane Wurstalternative je 70 - 80-g-Packg.",
+   "price": 1.11,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 0.99,
+   "card_percent": 0
+  },
+  {
+   "name": "ELEPHANT Knabbergebäck je 125 - 180-g-Beutel",
+   "price": 1.69,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 1.49,
+   "card_percent": 0
+  },
+  {
+   "name": "FUZE TEA Erfrischungsgetränk je 1,25-l-PET-Fl.",
+   "price": 1.29,
+   "old_price": 1.69,
+   "percent": 23,
+   "card_only": false,
+   "card_price": 0.99,
+   "card_percent": 41
+  },
+  {
+   "name": "OUZO 12 oder GOLD 12 Anisspirituose oder -likör je 0,7-l-Fl.",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 8.99,
+   "card_percent": 0
+  },
+  {
+   "name": "ROCKSTAR Energy Drink je 0,5-l-Dose",
+   "price": 0.88,
+   "old_price": 1.79,
+   "percent": 50,
+   "card_only": false,
+   "card_price": 0.75,
+   "card_percent": 58
+  },
+  {
+   "name": "WC-FRISCH Kraft Aktiv je 50-g-Packg.",
+   "price": 1.29,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 0.99,
+   "card_percent": 0
+  },
+  {
+   "name": "RITTER SPORT Schokolade Bunte Vielfalt je 100-g-Tafel",
+   "price": 0.99,
+   "old_price": 1.99,
+   "percent": 50,
+   "card_only": false,
+   "card_price": 0.88,
+   "card_percent": 55
+  },
+  {
+   "name": "DALLMAYR Crema d'Oro je 1-kg-Packg.",
+   "price": 12.99,
+   "old_price": 19.99,
+   "percent": 35,
+   "card_only": false,
+   "card_price": 11.99,
+   "card_percent": 40
   },
   {
    "name": "Span. Orangen je 1,5-kg-Netz",
@@ -1974,9 +2118,9 @@
   },
   {
    "name": "K-CLASSIC Pastasauce je 420-g-Glas",
-   "price": 3.0,
-   "old_price": null,
-   "percent": 0,
+   "price": 1.0,
+   "old_price": 3.0,
+   "percent": 67,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2361,9 +2505,9 @@
   },
   {
    "name": "LEIBNIZ Cream je 190 - 228-g-Packg.",
-   "price": 3.0,
-   "old_price": null,
-   "percent": 0,
+   "price": 1.0,
+   "old_price": 3.0,
+   "percent": 67,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -3090,9 +3234,9 @@
   },
   {
    "name": "FINISH Spülmaschinen-Tabs oder -Caps je 36 - 64-St.-Packg.",
-   "price": 11.0,
-   "old_price": null,
-   "percent": 0,
+   "price": 5.5,
+   "old_price": 11.0,
+   "percent": 50,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -3649,6 +3793,1023 @@
   {
    "name": "Schnittgrün 2,5kg je Bund",
    "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Ital./dtsch. Tafeläpfel je 1-kg-Schale",
+   "price": 1.99,
+   "old_price": 2.49,
+   "percent": 20,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LORENZ Saltletts Snacks je 100 - 200-g-Packg.",
+   "price": 1.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BODETA Gebrannte Erdnüsse je 175-g-Beutel",
+   "price": 0.89,
+   "old_price": 1.19,
+   "percent": 25,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "VIBA Nougat- oder Marzipan-Minis je 100 - 125-g-Beutel",
+   "price": 2.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MERCI Lovelies je 185-g-Packg.",
+   "price": 2.79,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "HANUTA Minis je 200-g-Packg.",
+   "price": 2.79,
+   "old_price": 3.29,
+   "percent": 15,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Mini-Schokoriegel je 13 - 21 St. = 350 - 368-g-Packg.",
+   "price": 2.19,
+   "old_price": 2.59,
+   "percent": 15,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Choc it! je 300-g-Beutel",
+   "price": 1.69,
+   "old_price": 1.99,
+   "percent": 15,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LINDT Weihnachtsnüsse oder -mandeln je 100-g-Beutel",
+   "price": 3.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "FERRERO Rocher Golden Stars je 7 St. = 80,5-g-Packg.",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MILKA Feine Kugeln oder Bonbons je 81 - 90-g-Packg.",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MILKA Weihnachtsmischung je 121-g-Packg.",
+   "price": 2.69,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SMARTIES oder KITKAT Weihnachtsmann je 56 - 85-g-Packg.",
+   "price": 1.79,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-WINTER EDITION Weihnachtsmann je 200-g-Stück",
+   "price": 1.39,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WEISS Fidelis Lebkuchen je 200-g-Packg.",
+   "price": 1.69,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-WINTER EDITION Schoko-Lolli je 10 St. = 150-g-Packg.",
+   "price": 1.39,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "KINDER Mix Bunte Mischung je 132-g-Beutel",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "2in1 Shampoo und Duschgel je 400-ml-Fl.",
+   "price": 3.99,
+   "old_price": 4.99,
+   "percent": 20,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ADIDAS Geschenkset Ice Dive oder UEFA 12 je Set",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ICON BEAUTY Geschenkset je Set",
+   "price": 7.77,
+   "old_price": 9.95,
+   "percent": 21,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Span. Eisbergsalat je Stück",
+   "price": 0.79,
+   "old_price": 1.19,
+   "percent": 33,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Hähnchen-Schenkel XXL je 2-kg-Großpackg.",
+   "price": 6.49,
+   "old_price": 8.49,
+   "percent": 23,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "RAMA Cremefine oder vegane Creme je 200 - 250-ml-Fl./-Becher",
+   "price": 0.79,
+   "old_price": 1.49,
+   "percent": 46,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BERTOLLI Olivenöl je 500-ml-Fl.",
+   "price": 4.99,
+   "old_price": 7.99,
+   "percent": 37,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LINDT Weihnachtsmann je 125-g-Stück",
+   "price": 2.99,
+   "old_price": 5.49,
+   "percent": 45,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CAPRI-SUN Fruchtsaftgetränk je 10 x 0,2-l-Packg.",
+   "price": 2.77,
+   "old_price": 4.29,
+   "percent": 35,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Toilettenpapier Soft XXL je Großpackg. = 20 x 220 Blatt",
+   "price": 5.99,
+   "old_price": 7.45,
+   "percent": 19,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "VARTA Knopfzellen CR2032 »Energy« je 8-St.-Packg.",
+   "price": 4.99,
+   "old_price": 11.99,
+   "percent": 58,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "VARTA Alkaline-Batterien AA oder AAA je 24-St.-Packg.",
+   "price": 6.99,
+   "old_price": 14.99,
+   "percent": 53,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WEINBERGER Handgelenk-Blutdruckmesser »84105« je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WEINBERGER Oberarm-Blutdruckmessgerät »84115« je",
+   "price": 9.99,
+   "old_price": 12.99,
+   "percent": 23,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WEINBERGER Infrarotlampe »59936« je",
+   "price": 12.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WEINBERGER Kompressor-Inhalator »84500« je",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WEINBERGER Pulsoximeter »84506« je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® L-Haken je 10-St.-Packg.",
+   "price": 0.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® Schimmelentferner je 500-ml-Flasche",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® Schimmelflecken-Blocker je 400-ml-Flasche",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® Schrumpfschläuche je 35-St.-Packg.",
+   "price": 0.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® Sechskantmuttern M6 je 30-St.-Packg.",
+   "price": 0.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® Silikon weiß je 310-ml-Kartusche",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® Winkel je 15-St.-Packg.",
+   "price": 0.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® Winkel je 6-St.-Packg.",
+   "price": 0.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® Akku-Doppelpack 20 V/4 Ah »PAP 20« je 2-St.-Packg.",
+   "price": 29.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE® Akku-Saugheber 4 V »PAV 4 A1« je",
+   "price": 14.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE PERFORMANCE® Bohr- und Meißelhammer »PPBH 1050 A1« je",
+   "price": 59.99,
+   "old_price": 79.99,
+   "percent": 25,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE PERFORMANCE® Einhandzwinge je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE PERFORMANCE® Einhandzwingen je 2-St.-Packg.",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE PERFORMANCE® Akku-Bohrschrauber 20 V »PABSP 20-Li C4« (ohne Akku) je",
+   "price": 29.99,
+   "old_price": 39.99,
+   "percent": 25,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PARKSIDE PERFORMANCE® Akku-Drehschlagschrauber 20 V »PPDSSA 20-Li B2« je",
+   "price": 39.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "TONIS SCHIMMELSCHOCK 5.2 Anti-Schimmel-Farbe Weiß 4,5-l-Eimer je 4,5-l-Eimer",
+   "price": 39.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "TONIS SCHIMMELSCHOCK 5.2 Anti-Schimmel-Farbe Weiß 300-ml-Dose je 300-ml-Dose",
+   "price": 14.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC H-Vollmilch, 3,5 % Fett je 1-l-Packg.",
+   "price": 0.67,
+   "old_price": 8.0,
+   "percent": 92,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "FUNNY-FRISCH Knuspersnack je 75 - 100-g-Packg.",
+   "price": 0.75,
+   "old_price": 3.0,
+   "percent": 75,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ÜLTJE Erdnüsse je 150 - 180-g-Dose",
+   "price": 1.35,
+   "old_price": 5.37,
+   "percent": 75,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "STEP BY STEP COMFORT Damen-Filzpantoffeln je Paar",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "STEP BY STEP COMFORT Herren-Filzpantoffeln je Paar",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Damen-Alpaka-Wollsocken je 2 Paar",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DYCKHOFF Bademantel je",
+   "price": 14.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DYCKHOFF Duschtuch je",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DYCKHOFF Duschvorhang je",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DYCKHOFF Gästetücher je 2-St.-Packg.",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DYCKHOFF Handtücher je 2-St.-Packg.",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DYCKHOFF Kinder-Bademantel je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DYCKHOFF Waschhandschuhe je 2-St.-Packg.",
+   "price": 0.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Herren-Alpaka-Wollsocken je 2 Paar",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LED-Glasdekoration je",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Raumduft »Cozy Winter« je",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Sitzkiste »Hüttenstyle« je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WEINBERGER Wärmekissen »Hüttenstyle« je",
+   "price": 24.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WEINBERGER Wärmeauflage »Hüttenstyle« je",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "X4-LIFE Elektrischer Kaminofen »702198« je",
+   "price": 34.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Span. Clementinen je 1-kg-Netz",
+   "price": 0.99,
+   "old_price": 2.49,
+   "percent": 60,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Marokk. Miniromatomaten je 500-g-Packg.",
+   "price": 1.79,
+   "old_price": 2.49,
+   "percent": 28,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Walnüsse XXL je 1-kg-Beutel",
+   "price": 2.99,
+   "old_price": 3.99,
+   "percent": 25,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "HERTA Grill- oder Saftschinken je 100-g-Packg.",
+   "price": 1.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Schlemmerfilet je 400-g-Packg.",
+   "price": 2.49,
+   "old_price": 2.99,
+   "percent": 16,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "EHRMANN High Protein Dessert oder Drink je 200-g-Becher oder 330-ml-Fl.",
+   "price": 1.29,
+   "old_price": 1.99,
+   "percent": 35,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PRÉSIDENT Meersalz-Butter je 250-g-Becher",
+   "price": 2.49,
+   "old_price": 4.49,
+   "percent": 44,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Sauermilchkäse weniger als 1 % Fett je 200-g-Packg.",
+   "price": 1.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Maasdamer je 300-g-Packg.",
+   "price": 1.89,
+   "old_price": 2.59,
+   "percent": 27,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CHEESTRINGS Käsestangen je 80-g-Packg.",
+   "price": 1.79,
+   "old_price": 2.29,
+   "percent": 21,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "KNORR Snack-Becher je 48 - 63-g-Becher",
+   "price": 0.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BARILLA Collezione oder Al Bronzo Pasta je 250 - 500-g-Packg.",
+   "price": 1.29,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Cashewkerne je 200-g-Beutel",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MERCI Together je 175-g-Packg.",
+   "price": 2.19,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "HARIBO Fruchtgummis oder Lakritze XXL je 340-g-Packg.",
+   "price": 1.19,
+   "old_price": 1.49,
+   "percent": 20,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "STORCK Nimm2 Fruchtbonbons, Soft oder Lollies je 200 - 429-g-Packg.",
+   "price": 1.69,
+   "old_price": 1.99,
+   "percent": 15,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SIERRA Tequila Blanco o. Reposado je 0,7-l-Fl.",
+   "price": 10.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "GERSTACKER Christkindles-Markt-Glühwein je 1-l-Fl.",
+   "price": 2.79,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ERDINGER Weißbier oder Alkoholfrei je Ka. 20 x 0,5-l-Fl.",
+   "price": 12.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DOKAS Hundesnack je 200 - 250-g-Packg.",
+   "price": 3.99,
+   "old_price": 5.79,
+   "percent": 31,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PURINA GOURMET Gold je 85-g-Dose",
+   "price": 0.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LENOR Unstoppables Wäscheparfüm",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Erdnüsse XXL je 750-g-Beutel",
+   "price": 2.99,
+   "old_price": 3.99,
+   "percent": 25,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Schälrippchen XXL je kg",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Minutensteaks aus dem Schweinelachs je 400-g-Packg.",
+   "price": 2.39,
+   "old_price": 2.99,
+   "percent": 20,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND WERTSCHÄTZE Thüringer Rostbratwurst g. t. S. XXL je 6 St. = 900-g-Großpackg.",
+   "price": 5.29,
+   "old_price": 6.99,
+   "percent": 24,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Schlemmerbraten aus dem Schweinenacken je kg",
+   "price": 6.79,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Hamburger vom Rind XXL je 6 St. = 600-g-Großpackg.",
+   "price": 6.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Geschenkstrauß Advent je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Bromelie im Keramik-Übertopf je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Hyazinthe in Weihnachtskeramik je",
+   "price": 3.29,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Kalanchoe je",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Orchidee im Keramik Übertopf je",
+   "price": 11.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Weihnachtsstern oder Zauberstern je",
+   "price": 1.69,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Weihnachtsstern oder Zauberstern je",
+   "price": 1.79,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Weihnachtszypresse, dekoriert je",
+   "price": 2.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Zauberstern Trio je",
+   "price": 5.55,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Hähnchen-Minutenschnitzel mariniert je 400-g-Packg.",
+   "price": 3.99,
+   "old_price": 4.99,
+   "percent": 20,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Weihnachtsbaum, dekoriert je",
+   "price": 12.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Weihnachtsstern Busch je",
+   "price": 8.88,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BARILLA Pesto je 190 - 200-g-Glas",
+   "price": 1.59,
+   "old_price": 3.49,
+   "percent": 54,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "JACK DANIEL'S Tennessee-Whiskey je 0,7-l-Fl.",
+   "price": 14.79,
    "old_price": null,
    "percent": 0,
    "card_only": false,
