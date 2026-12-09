@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-09T03:42+01:00",
+ "updated": "2026-12-09T19:57+01:00",
  "offers": [
+  {
+   "name": "LANDLIEBE Butter oder Die Streichzarte je 250-g-Packg.",
+   "price": 0.99,
+   "old_price": 2.99,
+   "percent": 66,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
   {
    "name": "BARILLA Classic Pasta je 500-g-Packg.",
    "price": 0.79,
@@ -9,15 +18,6 @@
    "card_only": false,
    "card_price": 0.69,
    "card_percent": 65
-  },
-  {
-   "name": "LANDLIEBE Butter oder Die Streichzarte je 250-g-Packg.",
-   "price": 1.29,
-   "old_price": 2.99,
-   "percent": 56,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
   },
   {
    "name": "ARLA Buko je 200-g-Becher",
@@ -3307,60 +3307,6 @@
   {
    "name": "Bettwäsche-Set »Frozen« je 2-teilig",
    "price": 17.99,
-   "old_price": null,
-   "percent": 0,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Nordmanntanne auf Holzkreuz je Baum",
-   "price": 19.99,
-   "old_price": null,
-   "percent": 0,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Nordmanntanne M je Baum",
-   "price": 23.99,
-   "old_price": null,
-   "percent": 0,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Nordmanntanne XL je Baum",
-   "price": 42.99,
-   "old_price": null,
-   "percent": 0,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Nordmanntanne Premium je Baum",
-   "price": 47.99,
-   "old_price": null,
-   "percent": 0,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Schnittgrün 1kg je Bund",
-   "price": 4.44,
-   "old_price": null,
-   "percent": 0,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Schnittgrün 2,5kg je Bund",
-   "price": 7.99,
    "old_price": null,
    "percent": 0,
    "card_only": false,
