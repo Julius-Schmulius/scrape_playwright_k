@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:57+01:00",
+ "updated": "2026-12-10T07:55+01:00",
  "offers": [
   {
    "name": "LANDLIEBE Butter oder Die Streichzarte je 250-g-Packg.",
@@ -441,6 +441,123 @@
    "card_only": false,
    "card_price": 27.99,
    "card_percent": 20
+  },
+  {
+   "name": "ORIGINAL WAGNER Piccolinis je 24 St. = 720-g-Packg.",
+   "price": 4.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 4.29,
+   "card_percent": 0
+  },
+  {
+   "name": "JIM BEAM Whiskey oder Whiskey-Likör je 1,5-l-Fl.",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 18.99,
+   "card_percent": 0
+  },
+  {
+   "name": "MÖVENPICK Kaffee je 500-g-Packg.",
+   "price": 5.99,
+   "old_price": 9.49,
+   "percent": 36,
+   "card_only": true,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BAILEYS Irish Cream Liqueur je 0,7-l-Fl.",
+   "price": 9.99,
+   "old_price": 12.99,
+   "percent": 23,
+   "card_only": false,
+   "card_price": 8.88,
+   "card_percent": 31
+  },
+  {
+   "name": "MON CHÉRI Pralinen mit Alkoholfüllung je 15 St. = 157-g-Packg.",
+   "price": 2.49,
+   "old_price": 3.99,
+   "percent": 37,
+   "card_only": true,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "JACK DANIEL'S Alkoholisches Mixgetränk je 0,33-l-Dose",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 1.79,
+   "card_percent": 0
+  },
+  {
+   "name": "MILKA Pralinés je 105 - 114-g-Packg.",
+   "price": 1.79,
+   "old_price": 3.49,
+   "percent": 48,
+   "card_only": false,
+   "card_price": 1.49,
+   "card_percent": 57
+  },
+  {
+   "name": "WARSTEINER Premium Pilsener je Ka. 20 x 0,5-l-Fl.",
+   "price": 10.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 9.99,
+   "card_percent": 0
+  },
+  {
+   "name": "CRELANDO® Premium-Malkoffer je 174-teilig",
+   "price": 39.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 29.99,
+   "card_percent": 25
+  },
+  {
+   "name": "LEGO SPEED CHAMPIONS »Bugatti Vision GT« Bau- und Spielset 77253 je 284-teilig",
+   "price": 19.99,
+   "old_price": 27.99,
+   "percent": 28,
+   "card_only": false,
+   "card_price": 17.99,
+   "card_percent": 35
+  },
+  {
+   "name": "LEGO SPEED CHAMPIONS »Ferrari SF90 XX Stradale« Bau- und Spielset 77254 je 339-teilig",
+   "price": 19.99,
+   "old_price": 27.99,
+   "percent": 28,
+   "card_only": false,
+   "card_price": 17.99,
+   "card_percent": 35
+  },
+  {
+   "name": "LEGO SPEED CHAMPIONS »Ford Mustang Hoonicorn V1« Bau- und Spielset 77262 je 345-teilig",
+   "price": 19.99,
+   "old_price": 27.99,
+   "percent": 28,
+   "card_only": false,
+   "card_price": 17.99,
+   "card_percent": 35
+  },
+  {
+   "name": "LEGO SPEED CHAMPIONS »McLaren W1« Bau- und Spielset 77257 je 287-teilig",
+   "price": 17.99,
+   "old_price": 27.99,
+   "percent": 35,
+   "card_only": true,
+   "card_price": null,
+   "card_percent": null
   },
   {
    "name": "PINK LADY Ital. Tafeläpfel je 900-g-Packg.",
@@ -3307,6 +3424,1041 @@
   {
    "name": "Bettwäsche-Set »Frozen« je 2-teilig",
    "price": 17.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SPREHE Hähnchenschenkel XXL je 2,5-kg-Packg.",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Seelachs-Portionsfilet XXL je 6 St. = 960-g-Großpackg.",
+   "price": 5.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Fischstäbchen XXL je 30 St. = 900-g-Großpackg.",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "NESTLÉ Mix-in Joghurt XXL je 6 x 115 - 120-g-Becher",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Fruchtjoghurt je 1-kg-Eimer",
+   "price": 1.99,
+   "old_price": 2.49,
+   "percent": 20,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DANONE Fruchtzwerge XXL je 6 x 100-g-Becher",
+   "price": 2.89,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ÖMÜR Böreklik je 1,5-kg-Dose",
+   "price": 3.99,
+   "old_price": 6.89,
+   "percent": 42,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BONDUELLE Goldmais oder Erbsen & Möhrchen je 9 x 150 - 200-g-Dose",
+   "price": 5.55,
+   "old_price": 5.98,
+   "percent": 7,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MAGGI Würze je 1-kg-Fl.",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Walnusskerne XXL je 500-g-Großpackg.",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Kaliforn. Pistazien XXL je 400-g-Großpackg.",
+   "price": 4.44,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "KITKAT, LION oder SMARTIES Minis XXL je 21 St. = 302 - 350-g-Packg.",
+   "price": 2.99,
+   "old_price": 6.39,
+   "percent": 53,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "STORCK Nimm 2 Lachgummi je 376-g-Packg.",
+   "price": 1.49,
+   "old_price": 1.89,
+   "percent": 21,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BACARDI Rum oder Rum-Spirituose je 1,5-l-Fl.",
+   "price": 18.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "VITAKRAFT Hundesnack XXL je 200 - 250-g-Packg.",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WEISSER RIESE Voll- oder Colorwaschmittel je",
+   "price": 11.99,
+   "old_price": 14.99,
+   "percent": 20,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SOMAT Geschirrreiniger XXL je",
+   "price": 6.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "HEAD & SHOULDERS Shampoo XXL je 800-ml-Fl.",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ONE FOR ALL TV-Wandhalterung »WM 2452« je",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "TRONIC® Akkus AA je 8-St.-Packg.",
+   "price": 6.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "TRONIC® Akkus AAA je 8-St.-Packg.",
+   "price": 6.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DENVER DVD-Player »DVH-7787« je",
+   "price": 24.99,
+   "old_price": 59.95,
+   "percent": 58,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "FONTASTIC Ladegerät 20 W je",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "FONTASTIC Ladegerät 35 W je",
+   "price": 5.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "FONTASTIC Ladegerät 65 W je",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MEDIARANGE 2-in-1-USB-Stick »MR937« je",
+   "price": 6.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "HISENSE QLED-TV »55Q7S« je",
+   "price": 333.0,
+   "old_price": 799.0,
+   "percent": 58,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "HYCELL Mini-LED-Taschenlampe je",
+   "price": 2.99,
+   "old_price": 5.99,
+   "percent": 50,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DENVER Powerbank »PQC-20008« je",
+   "price": 12.99,
+   "old_price": 24.95,
+   "percent": 47,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DENVER Tragbarer Monitor »PMO-15604K« je",
+   "price": 69.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "GRUNDIG Daten- und Ladekabel USB-A auf Lightning je",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "GRUNDIG Daten- und Ladekabel USB-C auf Lightning je",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "GRUNDIG Daten- und Ladekabel USB-A auf USB-C je",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "GRUNDIG Daten- und Ladekabel USB-C auf USB-C je",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "GRUNDIG 3-in-1-Ladekabel »36009« je",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MEDIARANGE microSDXC-Karte »MR955« je",
+   "price": 6.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MEDIARANGE USB-Stick »MR917« je",
+   "price": 6.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MEDIARANGE microSDHC-Speicherkarte »MR959« je",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "VALE Notebook 15,6 Zoll »V15D-6500Y-8512D« je",
+   "price": 299.0,
+   "old_price": 479.0,
+   "percent": 37,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "GIGASET DECT-Telefon-Trio »A270A« je",
+   "price": 54.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "VALE Android-Tablet »V10E W-4128« je",
+   "price": 84.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "OSRAM »SMART+ Macaron« BT-Lautsprecher mit Licht je",
+   "price": 9.99,
+   "old_price": 24.95,
+   "percent": 59,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "KAUFLAND MOBIL Starterpaket je",
+   "price": 4.99,
+   "old_price": 9.99,
+   "percent": 50,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ALPENHAIN Obazda oder Opflanzda je 125-g-Becher",
+   "price": 1.0,
+   "old_price": 3.0,
+   "percent": 67,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "VIVIL Halsbonbons je 120-g-Beutel",
+   "price": 1.0,
+   "old_price": 4.0,
+   "percent": 75,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "HAKLE Toilettenpapier Traumweich je Packg. 8 x 130 Blatt",
+   "price": 2.5,
+   "old_price": 5.0,
+   "percent": 50,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PAULANER Erfrischungsgetränk je 0,33-l-Dose",
+   "price": 0.59,
+   "old_price": 7.0,
+   "percent": 92,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Peruan./namib. Tafeltrauben, hell je 500-g-Packg.",
+   "price": 2.22,
+   "old_price": 2.79,
+   "percent": 20,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Span. Paprika XXL je 1-kg-Packg.",
+   "price": 2.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Dtsch. Möhren je 2-kg-Beutel",
+   "price": 1.11,
+   "old_price": 1.99,
+   "percent": 44,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "EBERSWALDER Wiener Würstchen je 8 St. = 400-g-Packg.",
+   "price": 2.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WILTMANN Bio-Salami je 50 - 80-g-Packg.",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "POPP Pikanter Brotaufstrich je 150-g-Becher",
+   "price": 1.19,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Lachsforelle je 100-g-Packg.",
+   "price": 2.22,
+   "old_price": 2.49,
+   "percent": 10,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DR. OETKER Pizza Suprema oder Rustica je 487 - 540-g-Packg.",
+   "price": 3.99,
+   "old_price": 5.49,
+   "percent": 27,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LOOSE Quäse oder Hausmacher je 200 - 220-g-Stück",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Schmelzkäsescheiben je 8 - 10 St. = 250-g-Packg.",
+   "price": 1.19,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LÄTTA Streichfett je 450-g-Becher",
+   "price": 1.11,
+   "old_price": 2.29,
+   "percent": 51,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "HEINZ Ketchup je 400 - 500-ml-Fl.",
+   "price": 1.69,
+   "old_price": 3.49,
+   "percent": 51,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SENSEO Kaffeepads je 8 - 16 St. = 84 - 125-g-Packg.",
+   "price": 2.22,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-CLASSIC Erdnüsse je 150-g-Packg.",
+   "price": 0.49,
+   "old_price": 0.69,
+   "percent": 28,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "RAFFAELLO Kokos-Mandel-Konfekt je 15 St. = 150-g-Packg.",
+   "price": 2.79,
+   "old_price": 3.29,
+   "percent": 15,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "KNOPPERS Riegel je 5 St. = 200-g-Packg.",
+   "price": 1.69,
+   "old_price": 2.49,
+   "percent": 32,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "GEROLSTEINER Mineralwasser je Ka. 12 x 0,75-l-Fl.",
+   "price": 6.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "VOLVIC Touch oder Tee je 1,5-l-PET-Fl.",
+   "price": 0.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MUMM Jahrgangssekt je 0,75-l-Fl.",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "OMAS GLÜHWEIN-BUDE Glühwein je 1-l-Packg.",
+   "price": 1.39,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "HEINEKEN Original Lager je Ka. 20 x 0,4-l-Fl.",
+   "price": 14.99,
+   "old_price": 20.99,
+   "percent": 28,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DICK & DURSTIG Küchentücher je Packg. 4 x 43 Blatt",
+   "price": 2.22,
+   "old_price": 2.69,
+   "percent": 17,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "NIVEA Creme- oder Pflegedusche je 250-ml-Fl.",
+   "price": 1.69,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LEIBNIZ Zoo je 125-g-Packg.",
+   "price": 1.29,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LEIBNIZ Kunterbunt oder Mini-Cookies je 125-g-Packg.",
+   "price": 1.29,
+   "old_price": 2.49,
+   "percent": 48,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LEIBNIZ Minis je 125 - 150-g-Packg.",
+   "price": 1.29,
+   "old_price": 2.49,
+   "percent": 48,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LAY'S Chips je 110 - 150-g-Packg.",
+   "price": 0.89,
+   "old_price": 1.99,
+   "percent": 55,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Schweinenacken/-kamm XXL ohne Knochen je kg",
+   "price": 4.99,
+   "old_price": 7.99,
+   "percent": 37,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Grobe Bratwurst je 5 St. = 400-g-Packg.",
+   "price": 1.69,
+   "old_price": 2.49,
+   "percent": 32,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Schinkenbraten je kg",
+   "price": 4.49,
+   "old_price": 7.99,
+   "percent": 43,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SCHWAMM Cordon-Bleu-Braten je kg",
+   "price": 8.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Filetsteak je kg",
+   "price": 34.95,
+   "old_price": 43.99,
+   "percent": 20,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Wochenstrauß je",
+   "price": 12.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Cymbidiengesteck im Glas je",
+   "price": 3.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Mini Orchidee im Keramik-Übertopf je",
+   "price": 5.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Gefärbte Orchidee je",
+   "price": 15.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Weihnachtsstern dekoriert je",
+   "price": 4.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Zauberstern je",
+   "price": 2.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Weihnachtsbaum, dekoriert je",
+   "price": 10.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Putenschenkel je kg",
+   "price": 4.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Orchidee je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Weihnachtszypresse, dekoriert je",
+   "price": 10.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DR. OETKER Müsli je 330 - 600-g-Packg.",
+   "price": 1.99,
+   "old_price": 3.99,
+   "percent": 50,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SCHOGETTEN Schokolade je 100-g-Packg.",
+   "price": 0.88,
+   "old_price": 1.79,
+   "percent": 50,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DOPPIO PASSO Primitivo IGT, Grillo DOC oder Alkoholfrei je 0,75-l-Fl.",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CALVIN KLEIN Damen-Ledergürtel je",
+   "price": 34.99,
+   "old_price": 59.9,
+   "percent": 41,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ESMARA® Damen-Hausschuhe je Paar",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CALVIN KLEIN Herren-Retroshorts je 3-St.-Packg.",
+   "price": 24.99,
+   "old_price": 44.99,
+   "percent": 44,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ARMANI Herren-Retroshorts je 3-St.-Packg.",
+   "price": 24.99,
+   "old_price": 50.0,
+   "percent": 50,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ARMANI Herren-T-Shirts je 2-St.-Packg.",
+   "price": 34.99,
+   "old_price": 60.0,
+   "percent": 41,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CALVIN KLEIN Herren-Ledergürtel je",
+   "price": 34.99,
+   "old_price": 59.9,
+   "percent": 41,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "TOM TAILOR Herren-Socken je 7 Paar",
+   "price": 12.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ESMARA MEN® Herren-Hausschuhe je Paar",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "TOMMY HILFIGER Damen-Geldbörse je",
+   "price": 39.99,
+   "old_price": 69.9,
+   "percent": 42,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CALVIN KLEIN Damen-Geldbörse je",
+   "price": 39.99,
+   "old_price": 69.9,
+   "percent": 42,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "FONTASTIC Smart-Armband »VELIC« je",
+   "price": 24.99,
+   "old_price": 39.99,
+   "percent": 37,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CARRERA LED-Beauty-Maske »34144« je",
+   "price": 29.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CRELANDO® Geschenkpapier je 10-m-Rolle",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "RAVENSBURGER Kugelbahn »GraviTrax micro« je",
+   "price": 12.99,
+   "old_price": 19.99,
+   "percent": 35,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LUPILU® Puppenwiege je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LUPILU® Puppenwagen je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SMART GAMES Knobelspiel »IQ Puzzler PRO« je",
+   "price": 8.99,
+   "old_price": 12.99,
+   "percent": 30,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SMART GAMES Knobelspiel »IQ Fit« je",
+   "price": 8.99,
+   "old_price": 12.99,
+   "percent": 30,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SMART GAMES Knobelspiel »IQ Link« je",
+   "price": 8.99,
+   "old_price": 12.99,
+   "percent": 30,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CARRERA RC-Fußball-Set »Bundesliga« je",
+   "price": 29.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CLEMENTONI Interaktiver Globus je",
+   "price": 49.99,
+   "old_price": 99.99,
+   "percent": 50,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "SQUISHMALLOWS Plüschtier »Weihnachten« je",
+   "price": 5.99,
+   "old_price": 9.99,
+   "percent": 40,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "CRIVIT® Elektronische Dartscheibe",
+   "price": 19.99,
    "old_price": null,
    "percent": 0,
    "card_only": false,
