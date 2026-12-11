@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:53+01:00",
+ "updated": "2026-12-11T09:34+01:00",
  "offers": [
   {
    "name": "LANDLIEBE Butter oder Die Streichzarte je 250-g-Packg.",
@@ -459,6 +459,24 @@
    "card_only": false,
    "card_price": 18.99,
    "card_percent": 0
+  },
+  {
+   "name": "ROTKÄPPCHEN Piccolo-Sekt je 0,2-l-Fl.",
+   "price": 0.99,
+   "old_price": 1.69,
+   "percent": 41,
+   "card_only": false,
+   "card_price": 0.88,
+   "card_percent": 47
+  },
+  {
+   "name": "ROTKÄPPCHEN Fruchtsecco je 0,2-l-Fl.",
+   "price": 0.99,
+   "old_price": 1.69,
+   "percent": 41,
+   "card_only": false,
+   "card_price": 0.88,
+   "card_percent": 47
   },
   {
    "name": "MÖVENPICK Kaffee je 500-g-Packg.",
@@ -3813,6 +3831,69 @@
    "price": 4.99,
    "old_price": 9.99,
    "percent": 50,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Niederl. Gurke, lose je Stück",
+   "price": 0.59,
+   "old_price": 0.79,
+   "percent": 25,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-PURLAND Putenschnitzel je 1-kg-Packg.",
+   "price": 8.99,
+   "old_price": 10.99,
+   "percent": 18,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ZOTT Sahnejoghurt oder Pure Joy je 140-g-Becher",
+   "price": 0.39,
+   "old_price": 0.99,
+   "percent": 60,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Frische Eier je 15-St.-Packg.",
+   "price": 2.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "NESCAFÉ Gold je 190 - 200-g-Glas",
+   "price": 5.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "LINDT Lindor je 500-g-Packg.",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PRIL Geschirrspülmittel je 450 - 675-ml-Fl.",
+   "price": 1.29,
+   "old_price": 1.75,
+   "percent": 26,
    "card_only": false,
    "card_price": null,
    "card_percent": null
