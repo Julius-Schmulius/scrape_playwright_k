@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:13+01:00",
+ "updated": "2026-12-19T11:46+01:00",
  "offers": [
   {
    "name": "MILKA Schokolade je 85 - 100-g-Tafel",
@@ -31,8 +31,8 @@
   {
    "name": "ROTKÄPPCHEN Sekt je 0,75-l-Fl.",
    "price": 2.39,
-   "old_price": null,
-   "percent": 0,
+   "old_price": 4.99,
+   "percent": 52,
    "card_only": false,
    "card_price": null,
    "card_percent": null
