@@ -1,65 +1,11 @@
 {
- "updated": "2026-12-25T22:59+01:00",
+ "updated": "2026-12-26T12:41+01:00",
  "offers": [
-  {
-   "name": "KNORR Fix je 28 - 90-g-Beutel",
-   "price": 0.39,
-   "old_price": 1.19,
-   "percent": 67,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
   {
    "name": "LORENZ Crunchips je 150-g-Packg.",
    "price": 0.88,
    "old_price": 1.99,
    "percent": 55,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "FUNNY-FRISCH Knuspersnack je 75 - 100-g-Packg.",
-   "price": 0.88,
-   "old_price": 1.99,
-   "percent": 55,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "MÜLLER Müllermilch je 400-ml-Fl.",
-   "price": 0.69,
-   "old_price": 1.49,
-   "percent": 53,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "DR. OETKER Die Ofenfrische oder Pizza Tradizionale je 385 - 415-g-Packg.",
-   "price": 1.77,
-   "old_price": 3.69,
-   "percent": 52,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "ROTKÄPPCHEN Sekt je 0,75-l-Fl.",
-   "price": 2.39,
-   "old_price": 4.99,
-   "percent": 52,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "ROTKÄPPCHEN Fruchtsecco je 0,75-l-Fl.",
-   "price": 2.39,
-   "old_price": 4.99,
-   "percent": 52,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -92,24 +38,6 @@
    "card_percent": null
   },
   {
-   "name": "PRINGLES Chips je 160 - 185-g-Dose",
-   "price": 1.39,
-   "old_price": 2.79,
-   "percent": 50,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "BECK'S Pils oder Gold je Ka. 20 x 0,5-l-Fl.",
-   "price": 9.99,
-   "old_price": 19.99,
-   "percent": 50,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
    "name": "Madagass. Litschi, lose je kg",
    "price": 3.99,
    "old_price": 7.99,
@@ -123,15 +51,6 @@
    "price": 0.75,
    "old_price": 1.49,
    "percent": 49,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "FROSTA Fertiggericht je 450 - 500-g-Beutel",
-   "price": 2.49,
-   "old_price": 4.79,
-   "percent": 48,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -173,22 +92,103 @@
    "card_percent": null
   },
   {
-   "name": "MILKA Schokolade je 250 - 300-g-Tafel",
-   "price": 2.79,
-   "old_price": 4.99,
+   "name": "Dtsch./niederl. Zwiebeln, rot je 1-kg-Packg.",
+   "price": 1.11,
+   "old_price": 1.99,
    "percent": 44,
    "card_only": false,
-   "card_price": 2.49,
-   "card_percent": 50
+   "card_price": null,
+   "card_percent": null
   },
   {
-   "name": "STARBUCKS Kaffeemischgetränk je 220-ml-Becher",
+   "name": "RED PASSION Ital. Kiwis, rot je 300-g-Packg.",
+   "price": 1.99,
+   "old_price": 3.49,
+   "percent": 42,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX Erfrischungsgetränke je Ka. 12 x 1-l-PET-Fl.",
+   "price": 9.99,
+   "old_price": 16.99,
+   "percent": 41,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Marokk. Miniromatomaten je 500-g-Packg.",
    "price": 1.49,
    "old_price": 2.49,
    "percent": 40,
    "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "FERRERO Rocher je 16 St. = 200-g-Packg.",
+   "price": 2.99,
+   "old_price": 4.79,
+   "percent": 37,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Griech./ägypt. Erdbeeren je 250-g-Schale",
+   "price": 2.49,
+   "old_price": 3.99,
+   "percent": 37,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "YENI RAKI Türk. Anisspirituose je 0,7-l-Fl.",
+   "price": 11.99,
+   "old_price": 18.99,
+   "percent": 36,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Berliner/Pfannkuchen je Stück",
+   "price": 0.29,
+   "old_price": 0.45,
+   "percent": 35,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Span. Romatomaten je 500-g-Schale",
+   "price": 1.29,
+   "old_price": 1.99,
+   "percent": 35,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "K-BIO ORGANIC Kolumb./brasil. Bio-Limetten je 4-St.-Packg.",
+   "price": 1.49,
+   "old_price": 2.29,
+   "percent": 34,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "STARBUCKS Kaffeemischgetränk je 220-ml-Becher",
+   "price": 1.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
    "card_price": 1.29,
-   "card_percent": 48
+   "card_percent": 0
   },
   {
    "name": "MEGGLE Kräuter-Butter je 100-g-Packg. oder 80-ml-Tube",
@@ -202,47 +202,47 @@
   {
    "name": "PATROS Original Feta od. Hirtenkäse je 150 - 180-g-Packg.",
    "price": 1.99,
-   "old_price": 3.29,
-   "percent": 39,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 1.69,
-   "card_percent": 48
+   "card_percent": 0
   },
   {
    "name": "NORDGUT Schmelzkäsezubereitung je 200-g-Schale",
    "price": 1.29,
-   "old_price": 1.49,
-   "percent": 13,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 0.99,
-   "card_percent": 33
+   "card_percent": 0
   },
   {
    "name": "K-CLASSIC Käse-Snacks je 220-g-Packg.",
    "price": 2.22,
-   "old_price": 2.69,
-   "percent": 17,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 1.99,
-   "card_percent": 26
+   "card_percent": 0
   },
   {
    "name": "POPP Pikanter Brotaufstrich je 125 - 150-g-Becher",
    "price": 1.19,
-   "old_price": 1.89,
-   "percent": 37,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 0.99,
-   "card_percent": 47
+   "card_percent": 0
   },
   {
    "name": "RÜGENWALDER MÜHLE Vegane Pfannen- oder Grillprodukte je 180 - 250-g-Packg.",
    "price": 2.79,
-   "old_price": 3.29,
-   "percent": 15,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 2.29,
-   "card_percent": 30
+   "card_percent": 0
   },
   {
    "name": "ERASCO Eintopf je 800-g-Dose",
@@ -256,11 +256,11 @@
   {
    "name": "BULL'S-EYE BBQ-Sauce je 300-ml-Fl.",
    "price": 1.99,
-   "old_price": 3.99,
-   "percent": 50,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 1.79,
-   "card_percent": 55
+   "card_percent": 0
   },
   {
    "name": "Baguette Parisienne je 420-g-Stück",
@@ -274,11 +274,11 @@
   {
    "name": "NUTELLA Nuss-Nugat-Creme je 450-g-Glas",
    "price": 2.49,
-   "old_price": 3.99,
-   "percent": 37,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 2.22,
-   "card_percent": 44
+   "card_percent": 0
   },
   {
    "name": "CHIO Dip! je 200-ml-Glas",
@@ -299,6 +299,15 @@
    "card_percent": 32
   },
   {
+   "name": "MILKA Schokolade je 250 - 300-g-Tafel",
+   "price": 2.79,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 2.49,
+   "card_percent": 0
+  },
+  {
    "name": "KITKAT, LION oder SMARTIES Minis je 10 St. = 144 - 180-g-Packg.",
    "price": 2.49,
    "old_price": 3.79,
@@ -310,38 +319,38 @@
   {
    "name": "KNOPPERS Goodies je 180-g-Packg.",
    "price": 1.99,
-   "old_price": 2.49,
-   "percent": 20,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 1.79,
-   "card_percent": 28
+   "card_percent": 0
   },
   {
    "name": "DE BEUKELAER Prinzen-Rolle je 352 - 400-g-Packg.",
    "price": 1.69,
-   "old_price": 2.59,
-   "percent": 34,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 1.49,
-   "card_percent": 42
+   "card_percent": 0
   },
   {
    "name": "BOMBAY Sapphire London Dry Gin oder je 0,7-l-Fl.",
    "price": 16.99,
-   "old_price": 22.99,
-   "percent": 26,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 15.99,
-   "card_percent": 30
+   "card_percent": 0
   },
   {
    "name": "DIPLOMATICO Reserva Exclusiva Rum je 0,7-l-Fl.",
    "price": 29.99,
-   "old_price": 39.99,
-   "percent": 25,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 27.99,
-   "card_percent": 30
+   "card_percent": 0
   },
   {
    "name": "JACK DANIEL'S Tennessee-Whiskey je 0,7-l-Fl.",
@@ -355,29 +364,29 @@
   {
    "name": "GORBATSCHOW Wodka Original oder Citron je 0,7-l-Fl.",
    "price": 5.99,
-   "old_price": 9.79,
-   "percent": 38,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 5.55,
-   "card_percent": 43
+   "card_percent": 0
   },
   {
    "name": "MAYBACH Qualitätswein oder Alkoholfrei je 0,75-l-Fl.",
    "price": 2.99,
-   "old_price": 4.99,
-   "percent": 40,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 2.49,
-   "card_percent": 50
+   "card_percent": 0
   },
   {
    "name": "MIONETTO Prosecco DOC Treviso oder Orange Spritz Aperitivo je 0,75-l-Fl.",
    "price": 5.99,
-   "old_price": 9.99,
-   "percent": 40,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 4.99,
-   "card_percent": 50
+   "card_percent": 0
   },
   {
    "name": "SPATEN Münchner Hell je Ka. 20 x 0,5-l-Fl.",
@@ -391,11 +400,11 @@
   {
    "name": "PURINA GOURMET Gold je 85-g-Dose",
    "price": 0.49,
-   "old_price": 0.65,
-   "percent": 24,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": 0.39,
-   "card_percent": 40
+   "card_percent": 0
   },
   {
    "name": "Span. Zitronen XXL je 1-kg-Netz",
@@ -429,15 +438,6 @@
    "price": 0.99,
    "old_price": null,
    "percent": 0,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "RED PASSION Ital. Kiwis, rot je 300-g-Packg.",
-   "price": 1.99,
-   "old_price": 3.49,
-   "percent": 42,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -510,15 +510,6 @@
    "price": 3.99,
    "old_price": 5.49,
    "percent": 27,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Span. Romatomaten je 500-g-Schale",
-   "price": 1.29,
-   "old_price": 1.99,
-   "percent": 35,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -627,15 +618,6 @@
    "price": 1.79,
    "old_price": 2.49,
    "percent": 28,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Dtsch./niederl. Zwiebeln, rot je 1-kg-Packg.",
-   "price": 1.11,
-   "old_price": 1.99,
-   "percent": 44,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -884,37 +866,10 @@
    "card_percent": null
   },
   {
-   "name": "Griech./ägypt. Erdbeeren je 250-g-Schale",
-   "price": 2.49,
-   "old_price": 3.99,
-   "percent": 37,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
    "name": "Dtsch./span. Kräuter XXL je 75 - 200-g-Packg.",
    "price": 1.49,
    "old_price": 1.99,
    "percent": 25,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "K-BIO ORGANIC Kolumb./brasil. Bio-Limetten je 4-St.-Packg.",
-   "price": 1.49,
-   "old_price": 2.29,
-   "percent": 34,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "Marokk. Miniromatomaten je 500-g-Packg.",
-   "price": 1.49,
-   "old_price": 2.49,
-   "percent": 40,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1021,8 +976,8 @@
   {
    "name": "K-PURLAND Minutensteaks aus dem Schweinelachs je 400-g-Packg.",
    "price": 2.49,
-   "old_price": 2.99,
-   "percent": 16,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1030,8 +985,8 @@
   {
    "name": "K-PURLAND Rinderhackfleisch je 500-g-Packg.",
    "price": 4.49,
-   "old_price": 5.79,
-   "percent": 22,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1192,8 +1147,8 @@
   {
    "name": "K-CLASSIC Bacon-Scheiben je 100-g-Packg.",
    "price": 0.89,
-   "old_price": 1.19,
-   "percent": 25,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1210,8 +1165,8 @@
   {
    "name": "GUTFRIED Hähnchensalami je 100-g-Packg.",
    "price": 1.59,
-   "old_price": 1.99,
-   "percent": 20,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1246,8 +1201,8 @@
   {
    "name": "KLEINEMAS Wacholder-Bauch je 300-g-Stück",
    "price": 3.99,
-   "old_price": 5.49,
-   "percent": 27,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1255,8 +1210,8 @@
   {
    "name": "K-CLASSIC Cabanossi je 2 St. = 300-g-Packg.",
    "price": 1.99,
-   "old_price": 2.79,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1264,8 +1219,8 @@
   {
    "name": "TARCZYNSKI Original Polnische Krakauer je 320-g-Packg.",
    "price": 2.79,
-   "old_price": 3.19,
-   "percent": 12,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1291,8 +1246,8 @@
   {
    "name": "K-WERTSCHÄTZE Bockwurst mit Rindfleisch je 100 g",
    "price": 0.79,
-   "old_price": 1.39,
-   "percent": 43,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1300,8 +1255,8 @@
   {
    "name": "LANGEWIESCHE Butterschinken je 100 g",
    "price": 1.39,
-   "old_price": 2.49,
-   "percent": 44,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1327,8 +1282,8 @@
   {
    "name": "SCHULTE Sportler-Salami je 100 g",
    "price": 1.49,
-   "old_price": 2.39,
-   "percent": 37,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1345,8 +1300,8 @@
   {
    "name": "Karpfen je 100 g",
    "price": 0.99,
-   "old_price": 1.29,
-   "percent": 23,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1354,8 +1309,8 @@
   {
    "name": "Norw. Lachsfilet je 100 g",
    "price": 2.29,
-   "old_price": 2.69,
-   "percent": 14,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1363,8 +1318,8 @@
   {
    "name": "Heringshappen in Dillcreme je 100 g",
    "price": 0.99,
-   "old_price": 1.49,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1372,8 +1327,8 @@
   {
    "name": "ZOTT Sahnejoghurt oder Pure Joy je 140-g-Becher",
    "price": 0.49,
-   "old_price": 0.99,
-   "percent": 50,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1381,8 +1336,8 @@
   {
    "name": "KINDER Maxi King je 3 St. = 105-g-Packg.",
    "price": 1.49,
-   "old_price": 1.99,
-   "percent": 25,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1390,8 +1345,8 @@
   {
    "name": "KINDER Pingui je 8 St. = 240-g-Packg.",
    "price": 2.49,
-   "old_price": 3.29,
-   "percent": 24,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1399,8 +1354,8 @@
   {
    "name": "DR. OETKER Momente Mousse je 100-g-Becher",
    "price": 0.69,
-   "old_price": 0.89,
-   "percent": 22,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1417,8 +1372,8 @@
   {
    "name": "LANDLIEBE Pudding je 150 - 225-g-Becher",
    "price": 0.49,
-   "old_price": 0.99,
-   "percent": 50,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1426,8 +1381,17 @@
   {
    "name": "ZUM DORFKRUG Fruchtgrütze je 360 - 375-g-Glas",
    "price": 1.99,
-   "old_price": 2.79,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "MÜLLER Müllermilch je 400-ml-Fl.",
+   "price": 0.69,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1453,8 +1417,8 @@
   {
    "name": "DR. OETKER Crème fraîche, légère oder Vega je 125 - 150-g-Becher",
    "price": 0.99,
-   "old_price": 1.39,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1471,8 +1435,8 @@
   {
    "name": "LECKERMÄULCHEN Milch-Quark je 150-g-Becher",
    "price": 0.66,
-   "old_price": 0.99,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1480,8 +1444,8 @@
   {
    "name": "DANONE Fruchtzwerge je 6 St. = 300-g-Packg.",
    "price": 1.49,
-   "old_price": 2.39,
-   "percent": 37,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1489,8 +1453,8 @@
   {
    "name": "MLEKOVITA Twaróg Polski Quark je 230-g-Packg.",
    "price": 1.49,
-   "old_price": 1.89,
-   "percent": 21,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1498,8 +1462,8 @@
   {
    "name": "QUARKI Quark je 250-g-Packg.",
    "price": 1.69,
-   "old_price": 1.99,
-   "percent": 15,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1507,8 +1471,8 @@
   {
    "name": "RÜGENER BADEJUNGE Dtsch. Weichkäse je 125 - 150-g-Packg.",
    "price": 1.88,
-   "old_price": 2.69,
-   "percent": 30,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1516,8 +1480,8 @@
   {
    "name": "K-CLASSIC Mini-Mozzarella 45 % Fett i. Tr. je 245-g-Packg.",
    "price": 0.99,
-   "old_price": 1.29,
-   "percent": 23,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1525,8 +1489,8 @@
   {
    "name": "K-CLASSIC Sauermilchkäse weniger als 1 % Fett je 200-g-Packg.",
    "price": 1.69,
-   "old_price": 1.99,
-   "percent": 15,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1534,8 +1498,8 @@
   {
    "name": "ROUGETTE Grill- oder Ofenkäse je 180-g-Packg.",
    "price": 1.99,
-   "old_price": 3.69,
-   "percent": 46,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1552,8 +1516,8 @@
   {
    "name": "K-CLASSIC Mascarpone je 500-g-Becher",
    "price": 2.99,
-   "old_price": 3.75,
-   "percent": 20,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1561,8 +1525,8 @@
   {
    "name": "RAMA Pflanzliches Streichfett je 400 - 450-g-Becher",
    "price": 1.29,
-   "old_price": 2.29,
-   "percent": 43,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1570,8 +1534,8 @@
   {
    "name": "FRICO Gouda jung g. g. A. je 100 g",
    "price": 0.79,
-   "old_price": 1.19,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1579,8 +1543,8 @@
   {
    "name": "ALMA Vorarlberger Bergkäse je 100 g",
    "price": 1.79,
-   "old_price": 2.99,
-   "percent": 40,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1588,8 +1552,8 @@
   {
    "name": "Stilfser DOP Südtiroler Käse je 100 g",
    "price": 1.99,
-   "old_price": 2.79,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1597,8 +1561,8 @@
   {
    "name": "OLD AMSTERDAM Holl. Hartkäse je 100 g",
    "price": 1.79,
-   "old_price": 2.49,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1606,8 +1570,8 @@
   {
    "name": "MILRAM Müritzer je 100 g",
    "price": 0.99,
-   "old_price": 1.89,
-   "percent": 47,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1624,8 +1588,8 @@
   {
    "name": "SAINT ALBRAY oder CHAUMES Franz. Weichkäse je 100 g",
    "price": 1.49,
-   "old_price": 2.69,
-   "percent": 44,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1633,8 +1597,8 @@
   {
    "name": "FRIENDS OF ASIA Frozen Dessert oder XTRA Xara-Eis je 75 - 100-ml-Packg.",
    "price": 1.99,
-   "old_price": 2.99,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1642,8 +1606,8 @@
   {
    "name": "BEN & JERRY'S Eis je 427 - 465-ml-Packg.",
    "price": 3.49,
-   "old_price": 6.99,
-   "percent": 50,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1671,6 +1635,24 @@
    "price": 1.99,
    "old_price": 2.99,
    "percent": 33,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "FROSTA Fertiggericht je 450 - 500-g-Beutel",
+   "price": 2.49,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "DR. OETKER Die Ofenfrische oder Pizza Tradizionale je 385 - 415-g-Packg.",
+   "price": 1.77,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1732,8 +1714,8 @@
   {
    "name": "FROSTA Schlemmerfilet, Backofen- oder Pfannen-Fisch je 240 - 360-g-Packg.",
    "price": 2.79,
-   "old_price": 4.99,
-   "percent": 44,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1741,8 +1723,8 @@
   {
    "name": "ESCAL Garnelenring je 270-g-Packg.",
    "price": 3.99,
-   "old_price": 5.79,
-   "percent": 31,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1759,8 +1741,8 @@
   {
    "name": "GIOVANNI RANA Pfannen-Gnocchi je 280 - 300-g-Packg.",
    "price": 1.99,
-   "old_price": 2.99,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1768,8 +1750,8 @@
   {
    "name": "KNACK & BACK Frischteig-Produkt je 260 - 600-g-Packg.",
    "price": 2.29,
-   "old_price": 2.99,
-   "percent": 23,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1777,8 +1759,8 @@
   {
    "name": "K-CLASSIC Frischer Blätterteig je 275-g-Packg.",
    "price": 0.79,
-   "old_price": 0.95,
-   "percent": 16,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1786,8 +1768,8 @@
   {
    "name": "POPP Feinkostsalat je 400-g-Becher",
    "price": 1.89,
-   "old_price": 2.49,
-   "percent": 24,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1813,8 +1795,8 @@
   {
    "name": "BÜSUMER FEINKOST Räucherlachs je 100-g-Packg.",
    "price": 3.29,
-   "old_price": 4.59,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1840,8 +1822,8 @@
   {
    "name": "K-CLASSIC Mandarin-Orangen je 312-g-Dose",
    "price": 0.75,
-   "old_price": 0.89,
-   "percent": 15,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1858,8 +1840,8 @@
   {
    "name": "K-CLASSIC Mango-Scheiben je 425-g-Dose",
    "price": 1.11,
-   "old_price": 1.69,
-   "percent": 34,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1903,8 +1885,8 @@
   {
    "name": "HEINZ Ketchup je 400 - 500-ml-Fl.",
    "price": 1.79,
-   "old_price": 3.49,
-   "percent": 48,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1912,8 +1894,8 @@
   {
    "name": "KNORR Grillsauce je 250-ml-Fl.",
    "price": 0.99,
-   "old_price": 1.79,
-   "percent": 44,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1921,8 +1903,8 @@
   {
    "name": "DOVGAN Kondensmilch je 370-g-Dose",
    "price": 0.99,
-   "old_price": 1.79,
-   "percent": 44,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1955,19 +1937,10 @@
    "card_percent": null
   },
   {
-   "name": "Berliner/Pfannkuchen je Stück",
-   "price": 0.29,
-   "old_price": 0.45,
-   "percent": 35,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
    "name": "Weizenmischbrot je 1-kg-Stück",
    "price": 1.49,
-   "old_price": 1.85,
-   "percent": 19,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1975,8 +1948,8 @@
   {
    "name": "Bauernbrötchen mit Saaten je Stück",
    "price": 0.39,
-   "old_price": 0.49,
-   "percent": 20,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -1984,8 +1957,8 @@
   {
    "name": "K-CLASSIC Muffins je 4 St. = 360-g-Packg.",
    "price": 1.69,
-   "old_price": 1.99,
-   "percent": 15,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2002,8 +1975,8 @@
   {
    "name": "MAGGI 5-Minuten-Terrine oder Magic Asia Noodles je 41 - 75-g-Becher",
    "price": 0.99,
-   "old_price": 1.49,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2011,8 +1984,8 @@
   {
    "name": "MAGGI Asia-, Wirtshaus-Snack oder Creamy je 119 - 170-g-Beutel",
    "price": 0.99,
-   "old_price": 1.49,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2020,8 +1993,17 @@
   {
    "name": "MAGGI Suppe je Packg.",
    "price": 0.79,
-   "old_price": 1.19,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "KNORR Fix je 28 - 90-g-Beutel",
+   "price": 0.39,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2029,8 +2011,8 @@
   {
    "name": "MAGGI Für Genießer Saucen je Packg.",
    "price": 0.79,
-   "old_price": 0.99,
-   "percent": 20,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2065,8 +2047,8 @@
   {
    "name": "DR. OETKER Backmischung je 275 - 462-g-Packg.",
    "price": 2.49,
-   "old_price": 3.79,
-   "percent": 34,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2083,8 +2065,8 @@
   {
    "name": "DR. OETKER Dessertcreme je 60 - 96-g-Packg.",
    "price": 1.49,
-   "old_price": 2.29,
-   "percent": 34,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2110,8 +2092,8 @@
   {
    "name": "TCHIBO Aromatico Röstkaffee je 1-kg-Packg.",
    "price": 12.99,
-   "old_price": 17.99,
-   "percent": 27,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2128,8 +2110,8 @@
   {
    "name": "TASSIMO Kaffee-Kapseln je 118 - 268-g-Packg.",
    "price": 3.99,
-   "old_price": 6.99,
-   "percent": 42,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2139,6 +2121,24 @@
    "price": 1.99,
    "old_price": 3.29,
    "percent": 39,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "FUNNY-FRISCH Knuspersnack je 75 - 100-g-Packg.",
+   "price": 0.88,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "PRINGLES Chips je 160 - 185-g-Dose",
+   "price": 1.39,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2191,8 +2191,8 @@
   {
    "name": "LAY'S Bugles je 75-g-Beutel",
    "price": 0.99,
-   "old_price": 1.99,
-   "percent": 50,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2200,8 +2200,8 @@
   {
    "name": "CHIO Tortillas Chips je 110-g-Packg.",
    "price": 0.88,
-   "old_price": 1.99,
-   "percent": 55,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2218,8 +2218,8 @@
   {
    "name": "LORENZ Saltletts je 175 - 250-g-Packg.",
    "price": 0.99,
-   "old_price": 2.29,
-   "percent": 56,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2281,8 +2281,8 @@
   {
    "name": "ÜLTJE Erdnüsse je 150 - 180-g-Dose",
    "price": 1.49,
-   "old_price": 2.49,
-   "percent": 40,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2299,8 +2299,8 @@
   {
    "name": "RITTER SPORT Schokolade je 75 - 100-g-Tafel",
    "price": 1.69,
-   "old_price": 2.29,
-   "percent": 26,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2315,19 +2315,10 @@
    "card_percent": null
   },
   {
-   "name": "FERRERO Rocher je 16 St. = 200-g-Packg.",
-   "price": 2.99,
-   "old_price": 4.79,
-   "percent": 37,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
    "name": "NESTLÉ Choco Crossies Original oder Choclait Chips je 115 - 150-g-Packg.",
    "price": 1.99,
-   "old_price": 3.79,
-   "percent": 47,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2335,8 +2326,8 @@
   {
    "name": "VIBA Nougat- oder Marzipan-Minis je 100 - 125-g-Beutel",
    "price": 2.79,
-   "old_price": 3.49,
-   "percent": 20,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2344,8 +2335,8 @@
   {
    "name": "MERCI Lovelies je 185-g-Packg.",
    "price": 2.49,
-   "old_price": 3.49,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2353,8 +2344,8 @@
   {
    "name": "KINDER Bueno je 6 St. = 117 - 129-g-Packg.",
    "price": 1.99,
-   "old_price": 3.29,
-   "percent": 39,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2362,8 +2353,8 @@
   {
    "name": "KNOPPERS Minis je 18 St. = 200-g-Packg.",
    "price": 1.99,
-   "old_price": 2.79,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2371,8 +2362,8 @@
   {
    "name": "KINDER Schoko-Bons je 200-g-Beutel",
    "price": 2.99,
-   "old_price": 3.99,
-   "percent": 25,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2380,8 +2371,8 @@
   {
    "name": "TROLLI Fruchtgummis je 150-g-Packg.",
    "price": 0.79,
-   "old_price": 1.09,
-   "percent": 27,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2389,8 +2380,8 @@
   {
    "name": "HARIBO Party-Box je 750-g-Dose",
    "price": 3.49,
-   "old_price": 4.99,
-   "percent": 30,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2407,8 +2398,8 @@
   {
    "name": "STORCK Vollmilch-Brocken oder Schoko-Toffees je 325-g-Packg.",
    "price": 1.59,
-   "old_price": 1.84,
-   "percent": 13,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2416,8 +2407,8 @@
   {
    "name": "STORCK Nimm2 Fruchtbonbons, Soft oder Lollies je 200 - 429-g-Packg.",
    "price": 1.69,
-   "old_price": 1.99,
-   "percent": 15,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2425,8 +2416,8 @@
   {
    "name": "STORCK Riesen je 231-g-Packg.",
    "price": 1.59,
-   "old_price": 1.79,
-   "percent": 11,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2434,8 +2425,8 @@
   {
    "name": "MAOAM Kracher, Pinballs oder Happy Fruttis je 175 - 200-g-Beutel",
    "price": 1.11,
-   "old_price": 1.39,
-   "percent": 20,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2452,8 +2443,8 @@
   {
    "name": "KUCHENMEISTER Koala je 75-g-Packg.",
    "price": 1.19,
-   "old_price": 1.49,
-   "percent": 20,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2461,17 +2452,8 @@
   {
    "name": "K-CLASSIC Cookies je 225-g-Packg.",
    "price": 1.29,
-   "old_price": 1.49,
-   "percent": 13,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
-   "name": "COCA-COLA, FANTA, SPRITE oder MEZZO MIX Erfrischungsgetränke je Ka. 12 x 1-l-PET-Fl.",
-   "price": 9.99,
-   "old_price": 16.99,
-   "percent": 41,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2479,8 +2461,8 @@
   {
    "name": "FEVER-TREE Premium-Erfrischungsgetränke je Packg. 4 x 0,2-l-Fl.",
    "price": 4.99,
-   "old_price": 5.99,
-   "percent": 16,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2488,8 +2470,8 @@
   {
    "name": "VITA Cola oder Limo je 1,5-l-PET-Fl.",
    "price": 0.69,
-   "old_price": 1.29,
-   "percent": 46,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2497,8 +2479,8 @@
   {
    "name": "ALMDUDLER Kräuterlimonade je 1-l-PET-Fl.",
    "price": 1.11,
-   "old_price": 1.79,
-   "percent": 37,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2506,8 +2488,8 @@
   {
    "name": "MOLOKO Erfrischungsgetränk je 0,25-l-Dose",
    "price": 0.99,
-   "old_price": 1.39,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2560,8 +2542,8 @@
   {
    "name": "CAPRI-SUN Fruchtsaftgetränk je 10 x 0,2-l-Packg.",
    "price": 2.99,
-   "old_price": 4.29,
-   "percent": 30,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2605,8 +2587,8 @@
   {
    "name": "ECKES Edelkirsch- oder Edler Eierlikör je 0,5-l-Fl.",
    "price": 5.49,
-   "old_price": 6.99,
-   "percent": 21,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2621,19 +2603,10 @@
    "card_percent": null
   },
   {
-   "name": "YENI RAKI Türk. Anisspirituose je 0,7-l-Fl.",
-   "price": 11.99,
-   "old_price": 18.99,
-   "percent": 36,
-   "card_only": false,
-   "card_price": null,
-   "card_percent": null
-  },
-  {
    "name": "SIERRA Tequila Blanco o. Reposado je 0,7-l-Fl.",
    "price": 9.99,
-   "old_price": 14.99,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2641,8 +2614,8 @@
   {
    "name": "ECHTER NORDHÄUSER Doppelkorn je 0,7-l-Fl.",
    "price": 5.99,
-   "old_price": 7.99,
-   "percent": 25,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2650,8 +2623,8 @@
   {
    "name": "OUZO 12 oder GOLD 12 Anisspirituose oder -likör je 0,7-l-Fl.",
    "price": 9.99,
-   "old_price": 11.99,
-   "percent": 16,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2659,8 +2632,8 @@
   {
    "name": "APEROL Aperitivo je 0,7-l-Fl.",
    "price": 8.88,
-   "old_price": 13.99,
-   "percent": 36,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2677,8 +2650,8 @@
   {
    "name": "NORDBRAND Cocktail je 0,7-l-Fl.",
    "price": 3.99,
-   "old_price": 5.49,
-   "percent": 27,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2686,8 +2659,8 @@
   {
    "name": "HAVANA CLUB Alkoholisches Mixgetränk je 0,33-l-Dose",
    "price": 1.99,
-   "old_price": 2.99,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2704,8 +2677,8 @@
   {
    "name": "CAPTAIN MORGAN, SMIRNOFF oder GORDON'S Alkoholisches Mixgetränk je 0,25 - 0,33-l-Dose",
    "price": 1.99,
-   "old_price": 2.79,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2722,8 +2695,8 @@
   {
    "name": "PIRCHER Edelbrand je 0,7-l-Fl.",
    "price": 14.99,
-   "old_price": 19.49,
-   "percent": 23,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2731,8 +2704,8 @@
   {
    "name": "HAVANA CLUB Original 3 Años o. Especial je 0,7-l-Fl.",
    "price": 9.99,
-   "old_price": 15.49,
-   "percent": 35,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2740,8 +2713,8 @@
   {
    "name": "CHANTRÉ Weinbrand je 0,7-l-Fl.",
    "price": 5.88,
-   "old_price": 8.99,
-   "percent": 34,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2776,8 +2749,8 @@
   {
    "name": "CHIVAS REGAL Blended Scotch Whisky je 0,7-l-Fl.",
    "price": 19.99,
-   "old_price": 29.99,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2785,8 +2758,8 @@
   {
    "name": "SOUTHERN COMFORT Whiskey-Likör je 0,7-l-Fl.",
    "price": 9.99,
-   "old_price": 13.99,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2794,8 +2767,8 @@
   {
    "name": "ABSOLUT Vodka je 0,7-l-Fl.",
    "price": 9.99,
-   "old_price": 14.99,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2803,8 +2776,8 @@
   {
    "name": "CONTESSA CAROLA Primitivo Puglia IGT je 0,75-l-Fl.",
    "price": 4.99,
-   "old_price": 9.49,
-   "percent": 47,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2812,8 +2785,8 @@
   {
    "name": "GOURMET PÈRE & FILS Entrecôte Merlot Cabernet Syrah je 0,75-l-Fl.",
    "price": 3.99,
-   "old_price": 5.99,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2821,8 +2794,8 @@
   {
    "name": "WZG MÖGLINGEN Süß & Fruchtig je 0,75-l-Fl.",
    "price": 3.49,
-   "old_price": 4.99,
-   "percent": 30,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2830,8 +2803,17 @@
   {
    "name": "TORRES Sangre de Toro oder Viña Sol Organic je 0,75-l-Fl.",
    "price": 4.44,
-   "old_price": 6.49,
-   "percent": 31,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ROTKÄPPCHEN Sekt je 0,75-l-Fl.",
+   "price": 2.39,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2839,8 +2821,8 @@
   {
    "name": "ROTKÄPPCHEN Riesling-Sekt je 0,75-l-Fl.",
    "price": 4.99,
-   "old_price": 6.49,
-   "percent": 23,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2848,8 +2830,8 @@
   {
    "name": "ROBBY BUBBLE Partygetränk je 0,75-l-Fl.",
    "price": 1.99,
-   "old_price": 3.29,
-   "percent": 39,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2857,8 +2839,17 @@
   {
    "name": "FÜRST VON METTERNICH Sekt je 0,2-l-Fl.",
    "price": 1.99,
-   "old_price": 2.99,
-   "percent": 33,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ROTKÄPPCHEN Fruchtsecco je 0,75-l-Fl.",
+   "price": 2.39,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2873,10 +2864,19 @@
    "card_percent": null
   },
   {
+   "name": "BECK'S Pils oder Gold je Ka. 20 x 0,5-l-Fl.",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
    "name": "LÖBAU Lausitzer Porter Schwarzes je Ka. 20 x 0,5-l-Fl.",
    "price": 12.99,
-   "old_price": 15.99,
-   "percent": 18,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2884,8 +2884,8 @@
   {
    "name": "MÖNCHSHOF Bier- und Biermisch- spezialitäten je Ka. 20 x 0,5-l-Fl.",
    "price": 12.99,
-   "old_price": 17.99,
-   "percent": 27,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2893,8 +2893,8 @@
   {
    "name": "LÜBZER Bier oder Biermischgetränk je Ka. 20 x 0,5-l-Fl.",
    "price": 9.99,
-   "old_price": 17.99,
-   "percent": 44,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2902,8 +2902,8 @@
   {
    "name": "ERDINGER Weißbier oder Alkoholfrei je Ka. 20 x 0,5-l-Fl.",
    "price": 12.99,
-   "old_price": 21.29,
-   "percent": 38,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2911,8 +2911,8 @@
   {
    "name": "BUDWEISER Budvar je Ka. 20 x 0,5-l-Fl.",
    "price": 13.99,
-   "old_price": 19.99,
-   "percent": 30,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2920,8 +2920,8 @@
   {
    "name": "ALLGÄUER BÜBLE BIER Edelbräu je Ka. 20 x 0,5-l-Fl.",
    "price": 13.99,
-   "old_price": 19.49,
-   "percent": 28,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2938,8 +2938,8 @@
   {
    "name": "CORONA Extra oder Cero 0.0 % je Ka. 20 x 0,355-l-Fl.",
    "price": 14.99,
-   "old_price": 21.49,
-   "percent": 30,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2965,8 +2965,8 @@
   {
    "name": "PFANNER Eistee je 2-l-Packg.",
    "price": 0.99,
-   "old_price": 1.99,
-   "percent": 50,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -2992,8 +2992,8 @@
   {
    "name": "VITAKRAFT Katzen-Snacks je 5 - 6 St. = 75 - 90-g-Packg.",
    "price": 1.69,
-   "old_price": 1.99,
-   "percent": 15,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -3055,8 +3055,8 @@
   {
    "name": "DER GENERAL Allzweckreiniger je 750-ml-Fl.",
    "price": 1.59,
-   "old_price": 1.95,
-   "percent": 18,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -3064,8 +3064,8 @@
   {
    "name": "RORAX Rohrfrei je 1-l-Fl.",
    "price": 2.99,
-   "old_price": 3.75,
-   "percent": 20,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -3100,8 +3100,8 @@
   {
    "name": "HIPP Bio-Mahlzeit oder -Fruchtbrei je 160 - 250-g-Glas",
    "price": 1.11,
-   "old_price": 1.65,
-   "percent": 32,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -3109,8 +3109,8 @@
   {
    "name": "SCHAUMA Shampoo oder Spülung je 250 - 400-ml-Fl.",
    "price": 1.49,
-   "old_price": 1.75,
-   "percent": 14,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -3145,8 +3145,8 @@
   {
    "name": "DR. BEST Zahnbürste Clean Pro je 1-St.-Packg.",
    "price": 1.99,
-   "old_price": 2.95,
-   "percent": 32,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -3154,8 +3154,8 @@
   {
    "name": "ODOL-MED3 Zahncreme je 75-ml-Tube",
    "price": 1.99,
-   "old_price": 2.45,
-   "percent": 18,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
@@ -3181,8 +3181,8 @@
   {
    "name": "BRUNO BANANI Duschgel Men je 250-ml-Fl.",
    "price": 2.29,
-   "old_price": 2.95,
-   "percent": 22,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
