@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:15+01:00",
+ "updated": "2026-12-29T02:08+01:00",
  "offers": [
   {
    "name": "LORENZ Crunchips je 150-g-Packg.",
@@ -405,6 +405,33 @@
    "card_only": false,
    "card_price": 0.39,
    "card_percent": 0
+  },
+  {
+   "name": "WECO Verbund-Feuerwerk »Diwali« je",
+   "price": 129.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 111.0,
+   "card_percent": 14
+  },
+  {
+   "name": "COMET Mega-Raketen-Sortiment »Rocket Super Stars« je 30-teilig",
+   "price": 34.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 29.99,
+   "card_percent": 14
+  },
+  {
+   "name": "WECO Verbund-Feuerwerk »Hyper Biest« je",
+   "price": 49.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": 39.99,
+   "card_percent": 20
   },
   {
    "name": "Span. Zitronen XXL je 1-kg-Netz",
@@ -3633,6 +3660,492 @@
    "price": 0.99,
    "old_price": 1.99,
    "percent": 50,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Brillant-Raketen-Sortiment »Starliner« je 20-teilig",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Verbund-Feuerwerk »Zenith« je",
+   "price": 54.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO XL-Blinkstern-Batterie »Mythos« je",
+   "price": 15.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO XXL-Batterie »Red Dragon« oder »Black Tiger« je",
+   "price": 22.22,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Verbund-Feuerwerk »Stronghold« je",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Palm-Star-Knister-Batterie »Superflare« je",
+   "price": 24.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO XXL-Feuerwerksrohr-Batterie »Superzündi« je",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Kombinations-Batterie »Falling Down« je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Premium-Raketen-Set »Goldrush Rockets« je 6-St.-Packg.",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO »Mosaik« Feuerwerksbatterie je",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Feuerwerksbatterie-Sortiment »Power Deluxe« je 8-teilig",
+   "price": 29.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Multi-Effekt-Batterie »Quicksilver« je",
+   "price": 4.44,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO »Snake Bite« Feuerwerksbatterie je",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "ANAF Feuerlöscher »PS1-X ABC« je 1-kg-Flasche",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BIC Mini-Stabfeuerzeug »J38« je",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BIC Feuerzeuge »Maxi« je 3-St.-Packg.",
+   "price": 2.49,
+   "old_price": 3.49,
+   "percent": 28,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BIC Stabfeuerzeug »Megalighter« je",
+   "price": 2.99,
+   "old_price": 3.89,
+   "percent": 23,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO XXL-Gold-Vulkan »Fuji« je",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO China-Knall-Sortiment »Hazard« je Packg.",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Kubische Kanonenschläge je 15-St.-Packg.",
+   "price": 12.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Römisches Licht »Magical Shots« je 5-St.-Packg.",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Sonnenvogel je 4-St.-Packg.",
+   "price": 2.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Römische-Lichter-Batterie »Speedlights« je",
+   "price": 6.66,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Bodenfeuerwerk »Schweizer Vulkan« je",
+   "price": 6.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET China-Böller D je 80-teilig",
+   "price": 9.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET XXL-Doppelschuss-Batterie »Crazy & Wild« je",
+   "price": 35.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Brillant-Raketen-Sortiment »Dimension« je 10-teilig",
+   "price": 12.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Mega-Raketen-Sortiment »High Speed« je 15-teilig",
+   "price": 22.22,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Neon-Premium-Vulkan »Magma Master« je",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Verbund-Feuerwerk »Space Commander« je",
+   "price": 29.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Feuertopf-Batterie »Vision« je",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET »Cyberpunk« Feuerwerksbatterie je",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET »Epic Blast« Verbundfeuerwerk je",
+   "price": 99.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Salut-Bombenrohr »Flashing Thunder« je 10-St.-Packg.",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET »Great Honor« Feuerwerksbatterie je",
+   "price": 25.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET »Iron Burst« Feuerwerksbatterie je",
+   "price": 24.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Feuerwerks-Batterie »Luchador« je",
+   "price": 24.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET »Lumo« Feuerwerksbatterie je",
+   "price": 17.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Feuerwerks-Batterie »Medusa« je",
+   "price": 11.11,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Knallsortiment »Power Balls XL« je 3-teilig",
+   "price": 4.44,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Feuerwerks-Batterie »Power Buster« je",
+   "price": 15.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Wunschraketen »Rocket Wishes« je 2-St-Packg.",
+   "price": 6.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO »Skarabäus« Feuerwerksbatterie je",
+   "price": 24.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "BIC Taschenfeuerzeug »Mini J25 Shine« je 3-St.-Packg.",
+   "price": 2.29,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Feuerwerks-Batterie »Chimera« je",
+   "price": 29.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET Verbund-Feuerwerk »Chrono Nova« je",
+   "price": 88.88,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Leuchtfontänen-Batterien »Funkenschmiede« je 4-St.-Packg.",
+   "price": 7.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Feuerwerks-Batterie »Joker Face« je",
+   "price": 19.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO Verbund-Feuerwerk »Out of Control« je",
+   "price": 119.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET »Wild Throat« Feuerwerksbatterie je",
+   "price": 14.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "WECO »Zombie Invasion« Single-Shot-Sortiment je 4-St.-Packg.",
+   "price": 3.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Knicklichter-Partyset je 43-teilig",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "Knicklichter-Set je 100-teilig",
+   "price": 1.99,
+   "old_price": null,
+   "percent": 0,
+   "card_only": false,
+   "card_price": null,
+   "card_percent": null
+  },
+  {
+   "name": "COMET »Fire Friends« Feuerwerksortiment je 162-teilig",
+   "price": 8.88,
+   "old_price": null,
+   "percent": 0,
    "card_only": false,
    "card_price": null,
    "card_percent": null
